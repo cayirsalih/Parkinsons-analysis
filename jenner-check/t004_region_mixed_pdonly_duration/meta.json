@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_region_mixed_pdonly_duration",
+  "source_file": "analysis_code.sas",
+  "source_blob_sha": "3ffedab9a8bfc76f058607aac229cbebe426ac3b",
+  "source_commit": "083b52841e61f59adea942d2a93a8a3f8c8ff635",
+  "notes": "PD-only primary-region mixed model (data primaryPDonly, group ne 0): PROC MIXED with REPEATED region/sub=id type=un, region|group interaction plus Duration covariate, lsmeans, and 5 ESTIMATE contrasts (PD vs PDd per region). Same mock cohort as t003."
+}

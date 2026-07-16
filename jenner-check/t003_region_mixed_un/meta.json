@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_region_mixed_un",
+  "source_file": "analysis_code.sas",
+  "source_blob_sha": "3ffedab9a8bfc76f058607aac229cbebe426ac3b",
+  "source_commit": "083b52841e61f59adea942d2a93a8a3f8c8ff635",
+  "notes": "Primary-region mixed-model section (data two -> data primary, region in 1-4): PROC MIXED with REPEATED region/sub=id type=un, region|group interaction, lsmeans, and 13 ESTIMATE contrasts (HC/PD/PDd x Amygdala/DLPFC/CingulumAnt/Hippocampus). Cohort sized to 12 subjects so the 7x per-region expansion (data two) stays under Jenner's unlicensed 100-observation cap with no truncation."
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-16T07:51:52Z",
+  "_captured_run_id": "r_d746ee8549344e9a86cdcfe5022a8041",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote primary (48 rows, 22 columns).",
+    "NOTE: DATA one",
+    "NOTE: Processing inline DATALINES (12 lines)",
+    "NOTE: Read 12 rows from DATALINES."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

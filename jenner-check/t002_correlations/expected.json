@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-16T07:51:52Z",
+  "_captured_run_id": "r_51ede4a9885642738595f45201d40cce",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote one (12 rows, 20 columns).",
+    "NOTE: DATA one",
+    "NOTE: Processing inline DATALINES (12 lines)",
+    "NOTE: Read 12 rows from DATALINES."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
