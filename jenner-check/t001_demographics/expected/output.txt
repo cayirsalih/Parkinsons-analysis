@@ -1,0 +1,273 @@
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : age
+
+                                                                 CL for Mean    CL for Mean
+        group                 N           Mean        Std Dev      Lower 95%      Upper 95%
+        -----------------------------------------------------------------------------------
+        0                     4           65.6            9.8           50.0           81.2
+        1                     4           69.3            4.2           62.6           76.0
+        2                     4           63.9            5.7           54.8           73.0
+        -----------------------------------------------------------------------------------
+
+      The Mixed Procedure       
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Dependent Variable           age
+Estimation Method           REML
+Number of Observations        12
+
+Covariance Parameter Estimates
+
+Cov Parm  Estimate
+--------  --------
+Residual   48.7586
+
+        Type III Tests of Fixed Effects         
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+group            2       9.0      0.63    0.5561
+
+         Fit Statistics          
+
+Statistic                   Value
+-----------------------  --------
+-2 Res Log Likelihood     77.2450
+AIC (Smaller is Better)   83.2449
+BIC (Smaller is Better)   84.6996
+
+                      Least Squares Means                       
+                          Effect=group                          
+
+group     Estimate  Standard Error        DF   t Value  Pr > |t|
+--------  --------  --------------  --------  --------  --------
+0          65.5750          3.4914       9.0     18.78    <.0001
+1          69.3000          3.4914       9.0     19.85    <.0001
+2          63.9000          3.4914       9.0     18.30    <.0001
+                                                   The FREQ Procedure
+
+Table of sex by group
+
+sex |         0 |         1 |         2 |      Total
+----+-----------+-----------+-----------+-----------
+1   |         1 |         3 |         4 |          8
+    |      8.33 |     25.00 |     33.33 |      66.67
+    |     12.50 |     37.50 |     50.00 |     100.00
+    |     25.00 |     75.00 |    100.00 |      66.67
+----+-----------+-----------+-----------+-----------
+2   |         3 |         1 |         0 |          4
+    |     25.00 |      8.33 |      0.00 |      33.33
+    |     75.00 |     25.00 |      0.00 |     100.00
+    |     75.00 |     25.00 |      0.00 |      33.33
+----+-----------+-----------+-----------+-----------
+Total |         4 |         4 |         4 |         12
+
+Statistics for Table of sex by group
+
+Statistic                                    DF      Value         Prob
+----------------------------------------------------------------------
+Chi-Square                                    2     5.2500       0.0724
+Likelihood Ratio Chi-Square                   2     6.2790       0.0433
+
+WARNING: Fisher's exact test not available for tables larger than 2x2.
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : age
+
+                                                                 CL for Mean    CL for Mean
+        group                 N           Mean        Std Dev      Lower 95%      Upper 95%
+        -----------------------------------------------------------------------------------
+        1                     4           69.3            4.2           62.6           76.0
+        2                     4           63.9            5.7           54.8           73.0
+        -----------------------------------------------------------------------------------
+
+                                               Analysis Variable : UPDRS3
+
+                                                                 CL for Mean    CL for Mean
+        group                 N           Mean        Std Dev      Lower 95%      Upper 95%
+        -----------------------------------------------------------------------------------
+        1                     4           15.6            2.5           11.7           19.6
+        2                     4           23.0            7.1           11.7           34.2
+        -----------------------------------------------------------------------------------
+
+                                              Analysis Variable : UPDRStot
+
+                                                                 CL for Mean    CL for Mean
+        group                 N           Mean        Std Dev      Lower 95%      Upper 95%
+        -----------------------------------------------------------------------------------
+        1                     4           26.8            6.2           16.9           36.8
+        2                     4           36.0            6.1           26.3           45.6
+        -----------------------------------------------------------------------------------
+
+                                              Analysis Variable : Duration
+
+                                                                 CL for Mean    CL for Mean
+        group                 N           Mean        Std Dev      Lower 95%      Upper 95%
+        -----------------------------------------------------------------------------------
+        1                     4            7.3            2.9            2.7           11.9
+        2                     4            5.6            2.3            1.9            9.3
+        -----------------------------------------------------------------------------------
+
+                                               Analysis Variable : madrs
+
+                                                                 CL for Mean    CL for Mean
+        group                 N           Mean        Std Dev      Lower 95%      Upper 95%
+        -----------------------------------------------------------------------------------
+        1                     4            6.1            2.5            2.1           10.1
+        2                     4           21.3            6.2           11.4           31.2
+        -----------------------------------------------------------------------------------
+
+                                                Analysis Variable : moca
+
+                                                                 CL for Mean    CL for Mean
+        group                 N           Mean        Std Dev      Lower 95%      Upper 95%
+        -----------------------------------------------------------------------------------
+        1                     4           25.7            1.1           24.0           27.5
+        2                     4           23.5            2.8           19.0           28.0
+        -----------------------------------------------------------------------------------
+
+                              The NPAR1WAY Procedure                              
+                 Wilcoxon Scores (Rank Sums) for Variable UPDRS3                  
+
+group            N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+1                4        13.0000            18.0000            3.4600      3.2500
+2                4        23.0000            18.0000            3.4600      5.7500
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         2.0833
+DF                      1
+Pr > Chi-Square    0.1489
+P Value            0.1489
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                  13.0000
+Expected Under H0                  18.0000
+Std Dev Under H0                    3.4641
+Z                                  -1.4434
+Two-Sided Pr > |Z|                  0.1489
+P Value                             0.1489
+Exact Two-Sided Pr >= |S - Mean|    0.2000
+                              The NPAR1WAY Procedure                              
+                Wilcoxon Scores (Rank Sums) for Variable UPDRStot                 
+
+group            N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+1                4        12.0000            18.0000            3.4600      3.0000
+2                4        24.0000            18.0000            3.4600      6.0000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         3.0000
+DF                      1
+Pr > Chi-Square    0.0833
+P Value            0.0833
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                  12.0000
+Expected Under H0                  18.0000
+Std Dev Under H0                    3.4641
+Z                                  -1.7321
+Two-Sided Pr > |Z|                  0.0833
+P Value                             0.0833
+Exact Two-Sided Pr >= |S - Mean|    0.1140
+                              The NPAR1WAY Procedure                              
+                Wilcoxon Scores (Rank Sums) for Variable Duration                 
+
+group            N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+1                4        21.0000            18.0000            3.4600      5.2500
+2                4        15.0000            18.0000            3.4600      3.7500
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         0.7500
+DF                      1
+Pr > Chi-Square    0.3865
+P Value            0.3865
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                  21.0000
+Expected Under H0                  18.0000
+Std Dev Under H0                    3.4641
+Z                                   0.8660
+Two-Sided Pr > |Z|                  0.3865
+P Value                             0.3865
+Exact Two-Sided Pr >= |S - Mean|    0.4860
+                              The NPAR1WAY Procedure                              
+                  Wilcoxon Scores (Rank Sums) for Variable madrs                  
+
+group            N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+1                4        10.0000            18.0000            3.4400      2.5000
+2                4        26.0000            18.0000            3.4400      6.5000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         5.3976
+DF                      1
+Pr > Chi-Square    0.0202
+P Value            0.0202
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                  10.0000
+Expected Under H0                  18.0000
+Std Dev Under H0                    3.4434
+Z                                  -2.3233
+Two-Sided Pr > |Z|                  0.0202
+P Value                             0.0202
+Exact Two-Sided Pr >= |S - Mean|    0.0290
+                              The NPAR1WAY Procedure                              
+                  Wilcoxon Scores (Rank Sums) for Variable moca                   
+
+group            N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+1                4        23.0000            18.0000            3.4600      5.7500
+2                4        13.0000            18.0000            3.4600      3.2500
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         2.0833
+DF                      1
+Pr > Chi-Square    0.1489
+P Value            0.1489
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                  23.0000
+Expected Under H0                  18.0000
+Std Dev Under H0                    3.4641
+Z                                   1.4434
+Two-Sided Pr > |Z|                  0.1489
+P Value                             0.1489
+Exact Two-Sided Pr >= |S - Mean|    0.2000
+

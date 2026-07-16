@@ -1,0 +1,64 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA one
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote one (12 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MIXED data=
+
+NOTE: PROC MIXED: using Python wrapper (mixed_renderer.py).
+NOTE: PROC MIXED results written to: ./ods_output/mixed_results.spec.json
+NOTE: Formula: age ~ C(group)
+NOTE: Group variable: None
+NOTE: Estimation method: REML (reml=True)
+NOTE: WARNING: No valid group variable. Fitting without random effects.
+NOTE: 
+NOTE: Mixed Linear Model Results:
+NOTE:                             OLS Regression Results                            
+NOTE: ==============================================================================
+NOTE: Dep. Variable:                    age   R-squared:                       0.122
+NOTE: Model:                            OLS   Adj. R-squared:                 -0.073
+NOTE: Method:                 Least Squares   F-statistic:                    0.6268
+NOTE: Date:                Thu, 16 Jul 2026   Prob (F-statistic):              0.556
+NOTE: Time:                        07:02:04   Log-Likelihood:                -38.622
+NOTE: No. Observations:                  12   AIC:                             83.24
+NOTE: Df Residuals:                       9   BIC:                             84.70
+NOTE: Df Model:                           2                                         
+NOTE: Covariance Type:            nonrobust                                         
+NOTE: ==============================================================================
+NOTE:                  coef    std err          t      P>|t|      [0.025      0.975]
+NOTE: ------------------------------------------------------------------------------
+NOTE: const         65.5750      3.491     18.782      0.000      57.677      73.473
+NOTE: group_1        3.7250      4.938      0.754      0.470      -7.444      14.894
+NOTE: group_2       -1.6750      4.938     -0.339      0.742     -12.844       9.494
+NOTE: ==============================================================================
+NOTE: Omnibus:                        0.223   Durbin-Watson:                   1.885
+NOTE: Prob(Omnibus):                  0.895   Jarque-Bera (JB):                0.359
+NOTE: Skew:                           0.239   Prob(JB):                        0.836
+NOTE: Kurtosis:                       2.300   Cond. No.                         3.73
+NOTE: ==============================================================================
+NOTE: 
+NOTE: Notes:
+NOTE: [1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+NOTE: Results written to: ./ods_output/mixed_results.json
+NOTE: ODS plot written: mixed_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: mixed_residual_histogram_panel.spec.json
+NOTE: ODS plot written: mixed_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: mixed_qq_plot.spec.json
+NOTE: ODS plot written: mixed_diagnostics.spec.json
+NOTE: PROC MIXED ODS Graphics generated.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_sex_group.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC NPAR1WAY data=
+

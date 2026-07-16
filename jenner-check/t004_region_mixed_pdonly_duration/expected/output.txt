@@ -1,0 +1,60 @@
+      The Mixed Procedure       
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Dependent Variable             y
+Estimation Method           REML
+Covariance Structure          UN
+Number of Observations        32
+
+Covariance Parameter Estimates
+
+Cov Parm  Estimate
+--------  --------
+UN(1,1)     0.2004
+UN(2,1)     0.0837
+UN(2,2)     0.0668
+UN(3,1)     0.0748
+UN(3,2)     0.0001
+UN(3,3)     0.0694
+UN(4,1)    -0.0003
+UN(4,2)     0.0026
+UN(4,3)     0.0269
+UN(4,4)     0.1262
+Residual    0.1157
+
+          Type III Tests of Fixed Effects           
+
+Effect          Num DF    Den DF   F Value    Pr > F
+------------  --------  --------  --------  --------
+Region               3      21.0      4.43    0.0146
+group                1      21.0     10.67    0.0037
+sex                  1      21.0      1.01    0.3267
+Region*group         3      21.0      0.46    0.7139
+age                  1      21.0      5.64    0.0271
+Duration             1      21.0      0.22    0.6456
+
+         Fit Statistics          
+
+Statistic                   Value
+-----------------------  --------
+-2 Res Log Likelihood     13.4756
+AIC (Smaller is Better)   17.4756
+BIC (Smaller is Better)   17.6345
+
+                       Solution for Fixed Effects                       
+
+Effect            Estimate  Standard Error        DF   t Value  Pr > |t|
+----------------  --------  --------------  --------  --------  --------
+Intercept           2.3780          0.3935      21.0      6.04    <.0001
+Region_1            0.0219          0.0959      21.0      0.23    0.8217
+Region_2            0.0694          0.0730      21.0      0.95    0.3529
+Region_3            0.1156          0.0673      21.0      1.72    0.1004
+group_1             0.2738          0.0838      21.0      3.27    0.0037
+sex_1               0.0477          0.0475      21.0      1.00    0.3267
+Region_1*group_1   -0.0419          0.0959      21.0     -0.44    0.6667
+Region_2*group_1    0.0006          0.0730      21.0      0.01    0.9933
+Region_3*group_1   -0.0506          0.0673      21.0     -0.75    0.4601
+age                -0.0133          0.0056      21.0     -2.38    0.0271
+Duration            0.0058          0.0124      21.0      0.47    0.6456

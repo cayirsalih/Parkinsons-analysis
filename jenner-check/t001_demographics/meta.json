@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_demographics",
+  "source_file": "analysis_code.sas",
+  "source_blob_sha": "3ffedab9a8bfc76f058607aac229cbebe426ac3b",
+  "source_commit": "083b52841e61f59adea942d2a93a8a3f8c8ff635",
+  "notes": "Demographics/clinical-feature section (lines 1-11 of analysis_code.sas): PROC MEANS (age by group), PROC MIXED (age~group), PROC FREQ (sex*group fisher), PROC MEANS (clinical scores PD/PDd), PROC NPAR1WAY (wilcoxon PD/PDd). Data source `libname.dataset` replaced with a 12-subject mock cohort (4 per group: HC/PD/PDd) matching the column shape the script reads."
+}

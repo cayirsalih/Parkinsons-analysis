@@ -1,0 +1,62 @@
+      The Mixed Procedure       
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Dependent Variable             y
+Estimation Method           REML
+Covariance Structure          UN
+Number of Observations        48
+
+Covariance Parameter Estimates
+
+Cov Parm  Estimate
+--------  --------
+UN(1,1)     0.1243
+UN(2,1)     0.0365
+UN(2,2)     0.0366
+UN(3,1)     0.0468
+UN(3,2)    -0.0048
+UN(3,3)     0.0714
+UN(4,1)    -0.0161
+UN(4,2)    -0.0216
+UN(4,3)    -0.0023
+UN(4,4)     0.0658
+Residual    0.0745
+
+          Type III Tests of Fixed Effects           
+
+Effect          Num DF    Den DF   F Value    Pr > F
+------------  --------  --------  --------  --------
+Region               3      34.0      2.52    0.0740
+group                2      34.0     25.47    <.0001
+sex                  1      34.0      0.48    0.4915
+Region*group         6      34.0      0.54    0.7739
+age                  1      34.0      4.74    0.0366
+
+         Fit Statistics          
+
+Statistic                   Value
+-----------------------  --------
+-2 Res Log Likelihood     12.6810
+AIC (Smaller is Better)   16.6810
+BIC (Smaller is Better)   17.6508
+
+                       Solution for Fixed Effects                       
+
+Effect            Estimate  Standard Error        DF   t Value  Pr > |t|
+----------------  --------  --------------  --------  --------  --------
+Intercept           2.3773          0.2985      34.0      7.96    <.0001
+Region_1            0.0523          0.0658      34.0      0.79    0.4326
+Region_2            0.0565          0.0553      34.0      1.02    0.3142
+Region_3            0.0781          0.0572      34.0      1.37    0.1811
+group_0             0.3920          0.0703      34.0      5.57    <.0001
+group_1             0.0671          0.0645      34.0      1.04    0.3058
+sex_1               0.0262          0.0377      34.0      0.70    0.4915
+Region_1*group_0    0.0608          0.0931      34.0      0.65    0.5179
+Region_2*group_0   -0.0258          0.0782      34.0     -0.33    0.7431
+Region_3*group_0   -0.0750          0.0809      34.0     -0.93    0.3606
+Region_1*group_1   -0.0723          0.0931      34.0     -0.78    0.4429
+Region_2*group_1    0.0135          0.0782      34.0      0.17    0.8635
+Region_3*group_1   -0.0131          0.0809      34.0     -0.16    0.8721
+age                -0.0096          0.0044      34.0     -2.18    0.0366
